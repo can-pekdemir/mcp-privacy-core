@@ -4,6 +4,11 @@
 ![status: experimental](https://img.shields.io/badge/status-experimental-orange)
 ![licence: Apache-2.0](https://img.shields.io/badge/code-Apache--2.0-blue)
 
+> **Looking for the tools themselves, or a plain-language explanation?** Go to the
+> [Agent Processing Ledger](https://github.com/can-pekdemir/agent-processing-ledger#in-plain-words) (a logbook of what your AI assistant processed) or the
+> [Sensitivity Policy Enforcer](https://github.com/can-pekdemir/sensitivity-policy-enforcer#in-plain-words) (a guard that stops risky actions).
+> Each has a short explainer in English, Nederlands and Türkçe.
+
 The shared library behind two Claude Code plugins:
 
 - [**Agent Processing Ledger**](https://github.com/can-pekdemir/agent-processing-ledger) records what an agent's tool calls processed.
