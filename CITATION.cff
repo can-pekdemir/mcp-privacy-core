@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "MCP Privacy Core"
+abstract: "Shared detectors, label lattice and connector registry for privacy tooling around MCP agent hosts."
+version: 0.1.0
+date-released: 2026-12-15
+license: Apache-2.0
+repository-code: "https://github.com/can-pekdemir/mcp-privacy-core"
+keywords: [privacy, GDPR, MCP, LLM agents, information-flow control]
+authors:
+  - family-names: Pekdemir
+    given-names: Can
+    affiliation: "Pekventures B.V."
+    city: Rijswijk
+    post-code: "2288 ER"
+    country: NL
+    website: "https://www.pekventures.com"
