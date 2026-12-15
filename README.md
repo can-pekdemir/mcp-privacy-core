@@ -14,7 +14,7 @@ The shared library behind two Claude Code plugins:
 - [**Agent Processing Ledger**](https://github.com/can-pekdemir/agent-processing-ledger) records what an agent's tool calls processed.
 - [**Sensitivity Policy Enforcer**](https://github.com/can-pekdemir/sensitivity-policy-enforcer) decides which data flows are allowed.
 
-Both use the same detectors, labels and registry from this package, so the policy that blocks a flow and the ledger that records it speak the same language.
+Both use the same detectors, labels and registry from this package, so the policy that blocks a flow and the ledger that records it speak the same language. The designs behind them are described in Pekventures Working Papers [No. 2026-01](https://pekventures.com/research/monotone-sensitivity-labels/) and [No. 2026-02](https://pekventures.com/research/evidence-over-declaration/) on the [Pekventures Research website](https://pekventures.com/research/).
 
 > **Status: experimental (v0.1.0).** Pure Python standard library; Python 3.10+.
 
